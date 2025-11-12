@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GuidesGrid from '../components/GuidesGrid.tsx';
+
+const guides = [
+  {
+    title: "Gestor de Consultas",
+    subtitle: "Guía de la aplicación para empleados y usuarios",
+    url: "https://guia-erp-gestor-consultas.vercel.app/",
+    imageUrl: "/img/consultas/gestor_consultas.png",
+    primaryColor: "#667eea",
+    secondaryColor: "#764ba2",
+    badge: "CRM",
+    badgeColor: "#10b981"
+  }
+];
+---
+
+<Layout title="Directorio de Guías - ERP">
+  <main style="min-height: 100vh; padding: 3rem 1rem; display: flex; align-items: center; justify-content: center;">
+    <GuidesGrid client:load guides={guides} />
+  </main>
+</Layout>
